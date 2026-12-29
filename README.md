@@ -1,8 +1,5 @@
 # ⚡ Ultimate Blockchain & Protocol Engineering Compendium
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Foundry](https://img.shields.io/badge/Built%20With-Foundry-red.svg)](https://getfoundry.sh/)
 [![Rust](https://img.shields.io/badge/Engineered%20With-Rust-orange.svg)](https://www.rust-lang.org/)
